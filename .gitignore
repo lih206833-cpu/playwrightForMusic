@@ -1,0 +1,21 @@
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+*.egg-info/
+
+# Test and logs
+.pytest_cache/
+.pytest_tmp/
+pytest-cache-files-*/
+logs/*.log
+
+# Download outputs
+downloads/
+
+# IDE
+.vscode/
+.idea/
